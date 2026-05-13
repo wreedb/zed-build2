@@ -1,0 +1,15 @@
+id = "build2"
+name = "Build2"
+description = "Build2 support."
+version = "0.1.0"
+schema_version = 1
+repository = "https://codeberg.org/wreedb/zed-build2"
+authors = ["Will Reed <wreed@disroot.org>"]
+
+[grammars.build2]
+repository = "https://codeberg.org/wreedb/tree-sitter-build2"
+commit = "562787fd37ff9a58c16eb17c379180d3e64c8cdf"
+
+[grammars.build2_manifest]
+repository = "https://codeberg.org/wreedb/tree-sitter-build2-manifest"
+commit = "404b6a78da7d057195a42180fc007e4ea916eec4"

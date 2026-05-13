@@ -1,0 +1,5 @@
+name = "Build2 manifest"
+grammar = "build2_manifest"
+path_suffixes = ["manifest"]
+line_comments = ["# "]
+block_comments = ["#\\", "#\\"]

@@ -1,0 +1,15 @@
+grammars/
+*.wasm
+*.tar
+*.tar.*
+*.gz
+*.z
+*.Z
+*.bz2
+*.br
+*.lz
+*.lzma
+*.lz4
+*.xz
+*.zip
+*.rar

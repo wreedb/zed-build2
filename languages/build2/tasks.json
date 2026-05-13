@@ -1,0 +1,7 @@
+[
+    {
+        "label": "build project",
+        "command": "b",
+        "cwd": "$ZED_DIRNAME"
+    }
+]

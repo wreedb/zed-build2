@@ -1,0 +1,13 @@
+name = "Build2"
+grammar = "build2"
+path_suffixes = [
+    "buildfile",
+    "build"
+]
+line_comments = ["# "]
+block_comments = ["#\\", "#\\"]
+brackets = [
+    { start = "{", end = "}", close = true, newline = true, not_in = ["dependency", "configuration"] },
+    { start = "[", end = "]", close = true, newline = false },
+    { start = "(", end = ")", close = true, newline = false },
+]
